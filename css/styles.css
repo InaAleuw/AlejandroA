@@ -1,0 +1,85 @@
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body{
+    font-size: 1.6rem; /** 1 rem = 10 px **/
+}
+
+img{
+    max-width: 100%;
+}
+
+.container{
+    width: 120rem;
+    margin: 0 auto;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E14137;
+}
+
+.navbar a {
+    flex-basis: 6%;
+}
+
+.nav-items{
+    display: flex;
+}
+
+.nav-items li{
+    margin: 0 3rem;
+    font-size: 3rem;
+    list-style: none;
+}
+
+.nav-items li a{
+    text-decoration: none;    
+    color: white;
+}
+
+.nav-items li a:hover{
+    text-decoration: none;    
+    color: black;
+}
+
+.background-image{
+    background-image: url("../img/background.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 50rem;
+    display: flex;
+    align-items: center;
+}
+
+.background-image h1{
+    color: white;
+    margin: 0 10rem;
+}
+
+.products{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card{
+    flex-basis: 33%;
+    display: flex;
+    flex-direction: column;
+    height: 65rem;
+}
+
+.card-img{
+    flex-basis: 30%;
+}
+
+.card-descrip{
+    flex-basis: 70%;
+}
